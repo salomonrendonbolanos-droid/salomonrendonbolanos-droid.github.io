@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta cherset="uft-8" />
+         <link rel="stylesheet" href="estilos.css" />
+
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>Yayo</h1>
+                <p><B>RAMON ES UNA LOCA?</B></p>
+            </div>
+            <div class="frm">
+                <label for="">si</label>
+                <input type="radio" value="si" name="pregunta-ramon"/>
+                <label for="">no</label>
+                <input type="radio" value="no" name="pregunta-ramon" />
+            </div>
+            <button id="btnFormulario">Enviar</button>
+        </div>
+
+    </body>
+    <script>
+<script>
+    const btn = document.getElementById('btnFormulario')
+
+    btn.addEventListener('click', function() {
+        const seleccion = document.querySelector('input[name="pregunta-ramon"]:checked')
+
+        // PRIMERO validar
+        if(!seleccion){
+            alert('Debes seleccionar una opción')
+            return
+        }
+
+        // DESPUÉS revisar el valor
+        if(seleccion.value === 'si'){
+            alert('efectivamente ya lo sabiamos')
+        } else if(seleccion.value === 'no'){
+            alert('seguro que no es una loca?')
+        }
+    })
+</script>
+
+        
+    </script>
+</html>
